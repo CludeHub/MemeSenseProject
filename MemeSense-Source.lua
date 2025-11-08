@@ -720,8 +720,6 @@ TabHose.Visible = not TabHose.Visible
 outlo.Visible = not outlo.Visible
 outlo_2.Visible = not outlo_2.Visible
 outlo_3.Visible = not outlo_3.Visible
-UserData.Visible = not UserData.Visible
-aboutFrame.Visible = false
 end)
 
 	function WindowFunctinos:AddTabLabel(Label)
